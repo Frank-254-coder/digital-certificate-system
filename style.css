@@ -1,0 +1,59 @@
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 0;
+     color: #1e293b;
+}
+ 
+/* HEADER DESIGN */
+header {
+     background-color: #12345a;
+      color: white;
+      text-align: center;
+      padding: 30px;
+}
+
+/* MAIN  CONTENT */
+main {
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* HEADINGS */
+h2 {
+    color: #12345a;
+}
+/* FORM INPUTS */
+input select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+     border: 1px solid #cbd5e1;
+     border-radius: 5px;
+     box-sizing: border-box;
+}
+/* BUTTON DESIGN */
+button {
+    background-color: #1565c0;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover {
+    background-color: #0d47a1;
+}
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}

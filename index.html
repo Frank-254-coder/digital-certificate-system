@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+        <title>Digital Certificate Portal</title>
+        <script src="./script.js" defer></script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Digital Certificate Generation System</h1>
+            <p>Certificate Management and Verification Portal</p>
+        </header>
+        <main>
+            <h2>Retrieve Your Certificate</h2>
+            <p>Welcome to our digital certificate portal.
+                Enter your identification details to locate your completion record.
+            </p>
+            <form>
+                <label for="fullName">Full Name:</label>
+                <input 
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name">
+                <br><br>
+                <label for="identificationNumber">Identification Number:</label>
+                <input 
+                type="text"
+                id="identificationNumber"
+                name="identificationNumber"
+                placeholder="Enter your identification number">
+                <br><br>
+                <label for="programme">Training Programme:</label>
+                <select id="programme" name="programme">
+                    <option value="Select programme"></option>
+                    <option value="ICT Training">ICT Training</option>
+                    <option value="leadership">Leadership Training</option>
+                    <option value="management">Management Training</option>
+                </select>
+                <br><br>
+                <button type="button" id="searchButton">
+                    Find My Certificate
+                </button>
+                <p id="message"></p>
+            </form>
+        </main>
+        <footer>
+            <p>Digital Certificate Generation System</p>
+            <p>Copyright 2026. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
